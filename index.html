@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RustChain - 128 Stars!</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; }
+        .banner {
+            width: 1200px;
+            height: 675px;
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0f0f1a 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .stars {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(2px 2px at 20px 30px, #ffd700, transparent),
+                        radial-gradient(2px 2px at 40px 70px, #ffd700, transparent),
+                        radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+                        radial-gradient(2px 2px at 160px 120px, #ffd700, transparent),
+                        radial-gradient(1px 1px at 230px 80px, #fff, transparent),
+                        radial-gradient(2px 2px at 300px 150px, #ffd700, transparent);
+            background-repeat: repeat;
+            background-size: 400px 200px;
+            animation: twinkle 3s ease-in-out infinite;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+        .content { position: relative; z-index: 1; text-align: center; }
+        .badge {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #ffd700, #ff8c00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+            animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .count {
+            font-size: 120px;
+            font-weight: 900;
+            color: #ffd700;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            line-height: 1;
+        }
+        .label {
+            font-size: 48px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: 24px;
+            color: #888;
+        }
+        .brand {
+            position: absolute;
+            bottom: 30px;
+            font-size: 20px;
+            color: #00ff41;
+            font-weight: bold;
+        }
+        .footer {
+            position: absolute;
+            bottom: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="stars"></div>
+        <div class="content">
+            <div class="badge">⭐</div>
+            <div class="count">128</div>
+            <div class="label">GitHub Stars!</div>
+            <div class="subtitle">Thank you to our amazing community</div>
+        </div>
+        <div class="brand">RustChain</div>
+        <div class="footer">rustchain.org</div>
+    </div>
+</body>
+</html>
